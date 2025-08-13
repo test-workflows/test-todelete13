@@ -1,0 +1,17 @@
+
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: test-todelete13
+  annotations:
+    backstage.io/kubernetes-id: test-todelete13
+    backstage.io/kubernetes-label-selector: 'app=spring-petclinic'
+    backstage.io/kubernetes-namespace: 'spring-petclinic-dev'
+    argocd/app-selector: rht-gitops.com/janus-argocd=test-todelete13
+    backstage.io/techdocs-ref: dir:.
+    github.com/project-slug: test-workflows/test-todelete13
+spec:
+  type: api
+  system: system:default/janus-orchestrator
+  lifecycle: production
+  owner: user:default/guest
